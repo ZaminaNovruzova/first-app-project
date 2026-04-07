@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: const Color.fromARGB(255, 133, 14, 14)),
       ),
-      home: const MyHomePage(title: 'Flutterzemine sagol'),
+      home: const MyHomePage(title: 'Flutterzemine test sagol'),
     );
   }
 }
